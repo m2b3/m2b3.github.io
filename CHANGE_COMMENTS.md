@@ -39,3 +39,11 @@
 - **Solution:** Codex added the verified title, authors, year, and arXiv link, matching existing citation formatting and italicizing the lab member.
 - **Result:** The independent-work list now includes FoAViS.
 - **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (not yet committed).
+
+## 2026-12-09 — Journal of Vision publication links
+
+- **Problem:** The Berreby and Krishna and Ipata et al. citations used older Journal of Vision links.
+- **Root Cause:** The publication list still contained a DOI URL and a legacy article URL.
+- **Solution:** Codex replaced both URLs in the Quarto source with the journal article URLs supplied by the user. Rendering is left to the user.
+- **Result:** Both citations point directly to the requested Journal of Vision pages.
+- **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (not yet committed).
