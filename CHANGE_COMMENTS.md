@@ -47,3 +47,11 @@
 - **Solution:** Codex replaced both URLs in the Quarto source with the journal article URLs supplied by the user. Rendering is left to the user.
 - **Result:** Both citations point directly to the requested Journal of Vision pages.
 - **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (not yet committed).
+
+## 2026-12-16 — JASA shared senior authorship
+
+- **Problem:** The JASA publication did not identify Catherine Guastavino and B. Suresh Krishna as shared senior authors.
+- **Root Cause:** The citation listed their names without contribution markers.
+- **Solution:** Codex added superscript asterisks to both names and a shared senior authorship note, as requested by the user.
+- **Result:** The citation explicitly credits both shared senior authors.
+- **Files Modified:** `output.qmd`, `CHANGE_COMMENTS.md` (uncommitted; no site render).

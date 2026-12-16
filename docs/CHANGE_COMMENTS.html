@@ -150,6 +150,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#canvit-link-cue-and-manuscript-links-in-news" id="toc-canvit-link-cue-and-manuscript-links-in-news" class="nav-link" data-scroll-target="#canvit-link-cue-and-manuscript-links-in-news">2026-10-01 — CanViT link cue and manuscript links in News</a></li>
   <li><a href="#foavis-independent-work-citation" id="toc-foavis-independent-work-citation" class="nav-link" data-scroll-target="#foavis-independent-work-citation">2026-11-08 — FoAViS independent-work citation</a></li>
   <li><a href="#journal-of-vision-publication-links" id="toc-journal-of-vision-publication-links" class="nav-link" data-scroll-target="#journal-of-vision-publication-links">2026-12-09 — Journal of Vision publication links</a></li>
+  <li><a href="#jasa-shared-senior-authorship" id="toc-jasa-shared-senior-authorship" class="nav-link" data-scroll-target="#jasa-shared-senior-authorship">2026-12-16 — JASA shared senior authorship</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -224,6 +225,16 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Solution:</strong> Codex replaced both URLs in the Quarto source with the journal article URLs supplied by the user. Rendering is left to the user.</li>
 <li><strong>Result:</strong> Both citations point directly to the requested Journal of Vision pages.</li>
 <li><strong>Files Modified:</strong> <code>output.qmd</code>, <code>CHANGE_COMMENTS.md</code> (not yet committed).</li>
+</ul>
+</section>
+<section id="jasa-shared-senior-authorship" class="level2">
+<h2 class="anchored" data-anchor-id="jasa-shared-senior-authorship">2026-12-16 — JASA shared senior authorship</h2>
+<ul>
+<li><strong>Problem:</strong> The JASA publication did not identify Catherine Guastavino and B. Suresh Krishna as shared senior authors.</li>
+<li><strong>Root Cause:</strong> The citation listed their names without contribution markers.</li>
+<li><strong>Solution:</strong> Codex added superscript asterisks to both names and a shared senior authorship note, as requested by the user.</li>
+<li><strong>Result:</strong> The citation explicitly credits both shared senior authors.</li>
+<li><strong>Files Modified:</strong> <code>output.qmd</code>, <code>CHANGE_COMMENTS.md</code> (uncommitted; no site render).</li>
 </ul>
 
 
